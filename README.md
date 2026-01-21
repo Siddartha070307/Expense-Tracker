@@ -25,4 +25,4 @@ It helps users track expenses, analyze spending patterns, and manage budgets.
 
 ## ▶️ How to Run
 ```bash
-python person finance Tracker.py
+python FinanceTracker.py
